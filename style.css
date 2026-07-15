@@ -1,0 +1,125 @@
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f7f7f7;
+    color:#222;
+}
+
+header{
+    background:#2f3e46;
+    color:white;
+    text-align:center;
+    padding:35px 20px;
+}
+
+.profile-pic{
+    width:130px;
+    height:130px;
+    border-radius:50%;
+    object-fit:cover;
+    border:3px solid white;
+    margin-bottom:15px;
+}
+
+header h1{
+    margin:0;
+}
+
+header p{
+    margin-top:8px;
+    color:#cfd8dc;
+}
+
+nav{
+    background:#3c4f5c;
+    text-align:center;
+    padding:12px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 14px;
+    font-size:14px;
+}
+
+nav a:hover{
+    color:#84c7ae;
+}
+
+main{
+    width:80%;
+    max-width:800px;
+    margin:30px auto;
+}
+
+section{
+    background:white;
+    padding:20px 25px;
+    margin-bottom:20px;
+    border-left:4px solid #2f3e46;
+}
+
+section h2{
+    margin-top:0;
+    color:#2f3e46;
+}
+
+ul{
+    padding-left:20px;
+}
+
+.edu-list{
+    list-style:none;
+    padding-left:0;
+}
+
+.edu-list li{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    padding:8px 0;
+    border-bottom:1px solid #eee;
+}
+
+.edu-title{
+    font-weight:bold;
+}
+
+.edu-place{
+    color:#666;
+}
+
+.skill-grid{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.skill-box{
+    background:#e8eef0;
+    padding:8px 14px;
+    border-radius:4px;
+    font-size:14px;
+}
+
+.project{
+    border-bottom:1px solid #eee;
+    padding:10px 0;
+}
+
+.project:last-child{
+    border-bottom:none;
+}
+
+.project h3{
+    margin:0;
+    color:#2f3e46;
+}
+
+footer{
+    text-align:center;
+    background:#2f3e46;
+    color:#cfd8dc;
+    padding:15px;
+}
